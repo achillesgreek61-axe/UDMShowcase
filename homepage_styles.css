@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: #FBCA29 ;
+  background-image: url('trybg_.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+header {
+  background-color: #206143;
+  display: flex;
+  color: white;
+  align-items: center;
+  padding: 20px ;
+  border-bottom: 15px solid #FBCA29;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+} 
+header img{
+  width: 5%;
+  height: 5%;
+  border-radius: 50%;
+  border: 2px solid #FBCA29;
+  display: flex;
+  margin-right: 1%;
+  gap: 12PX;
+}
+
+.slogan {
+  font-style: italic;
+  margin-top: 2px;
+  margin-bottom: 170px;
+  font-size: 25px;
+}
+.hero {
+ color: #206143;
+ text-align: center;
+ font-weight: bold;
+}
+
+.hero img {
+  width: 30%;
+  height: auto;
+  display: block;
+  margin: auto;
+  border-radius: 50% ;
+  padding: 10px;
+}
+
+.experience {
+  padding: 2px;
+  text-align: center; 
+  padding-bottom: 20px;
+  background: rgb(32, 97, 67, 0.5);
+}
+
+.experience h2 {
+  font-size: 32px;
+  margin: 10px 0px 10px 0px;
+} 
+
+.card-container {
+  position:relative;
+  display: flex;
+  align-items: center;
+}
+
+.cards {
+  display: flex;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 50px;
+  width: 240px;
+  transition: transform 0.3s ease;
+  flex: 0 0 auto;
+  margin: 0 8px;
+  align-items: center;
+} 
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #FBCA29;
+}
+
+.card img {
+  width: 150px;
+  margin-bottom: 16px;
+}
+ 
+ .nav-btn {
+  background: #FBCA29;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  font-size: 24px;
+  border-radius: 20%;
+  position: absolute;
+  top: 155%;
+  transform: translateY(-50%);
+ }
+
+ .nav-btn.left{
+  left: 2px;
+ }
+ 
+ .nav-btn.right{
+  right: 2px;
+ }
+ 
+.quote {
+  padding: 10px;
+  text-align: center;
+}
+
+blockquote {
+  font-weight: bold;
+  font-size: 27px;
+  font-style: italic;
+  margin-top: 30px;
+  padding: 5px;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 5px;
+}

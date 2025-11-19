@@ -1,0 +1,278 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Times New Roman", serif;
+  background-image: url('school.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+  overflow-x: hidden;
+}
+header {
+  background-color: #206143;
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+}
+header img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: 2px solid #FBCA29;
+  margin-right: 18px;
+}
+header {
+  text-align: center;
+  position: relative;
+  padding-bottom: 30px; 
+}
+nav {
+  background-color: #FBCA29;
+  border-radius: 999px;
+  padding: 5px 330px;
+  position: absolute;
+  bottom: 10px;          
+  left: 50%;
+  transform: translateX(-50%); 
+}
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #004000;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  position: relative;
+}
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 2px;
+  background-color: #004000;
+  transition: width 0.2s ease-in-out;
+}
+nav a:hover::after {
+  width: 100%;
+}
+.title-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start; 
+  padding-left: 20px; 
+}
+.title-wrapper h2 {
+  font-size: 40px;
+  font-weight: bold;
+  border: 3px solid #444;
+  border-radius: 10px;
+  padding: 5px 15px;
+  display: inline-block;
+  margin-top: 40px;
+  background: #444; 
+  color: white;
+}
+.college-layout {
+  display: flex;
+  justify-content: center;
+  margin: 80px auto 100px;
+  max-width: 1400px;
+  gap: 120px;
+}
+.left-column, .right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+.college {
+  display: flex;
+  align-items: center;
+  background: rgba(0,0,0,0.50);
+  border-radius: 12px;
+  padding: 15px 20px;
+  width: 420px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 2px solid rgba(12, 142, 83, 0.5);
+}
+.college:hover {
+  background: rgba(0,0,0,0.8);
+  transform: scale(1.03);
+}
+.college img {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-right: 18px;
+}
+.college a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+footer {
+  text-align: center;
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  font-size: 20px;
+  border-top: 3px solid #f0c000;
+  font-style: italic;
+}
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+}
+.carousel-container {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  max-width: 1500px;
+  position: relative;
+  border: 5px solid #0f5c2e;
+  border-radius: 14px;
+  padding: 25px;
+  background: rgba(0, 128, 0, 0.25);
+  backdrop-filter: blur(3px);
+}
+.arrow {
+  font-size: 60px;
+  color: white;
+  cursor: pointer;
+  padding: 20px;
+  user-select: none;
+}
+.arrow:hover { color: #f0c000; }
+.carousel-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+}
+.carousel-logo {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 6px solid #fff;
+  margin-right: 50px;
+}
+.carousel-text h2 { font-size: 38px; font-weight: bold; }
+.carousel-text h3 { font-size: 26px; margin-top: 10px; white-space: pre-line; }
+.close {
+  position: absolute;
+  top: 30px;
+  right: 50px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+}
+.close:hover { color: #f0c000; }
+
+.modal-footer-text {
+  position: absolute;
+  bottom: 25px;
+  width: 100%;
+  text-align: center;
+  font-size: 22px;
+  color: #f0c000;
+  font-style: italic;
+} 
+
+@media (max-width: 768px) {
+
+  header {
+    flex-direction: column;
+    padding: 15px 10px;
+  }
+  header img {
+    margin: 0 0 10px 0;
+    width: 50px;
+    height: 50px;
+  }
+  header h1 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  
+  nav {
+    padding: 5px 20px;
+    position: relative;
+    transform: none;
+    bottom: 0;
+    left: 0;
+    border-radius: 999px;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  nav a {
+    font-size: 0.8rem;
+  }
+
+  .title-wrapper h2 {
+    font-size: 28px;
+    padding: 5px 10px;
+  }
+  .college-layout {
+    flex-direction: column;
+    gap: 30px;
+    margin: 50px 20px 50px 20px;
+  }
+  .left-column, .right-column {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .college {
+    width: 100%;
+    padding: 10px;
+  }
+  .college img {
+    width: 70px;
+    height: 70px;
+    margin-right: 12px;
+  }
+  .college a {
+    font-size: 16px;
+  }
+  .carousel-container {
+    flex-direction: column;
+    padding: 15px;
+  }
+  .carousel-logo {
+    width: 180px;
+    height: 180px;
+    margin: 0 0 20px 0;
+  }
+  .carousel-text h2 {
+    font-size: 24px;
+    text-align: center;
+  }
+  .carousel-text h3 {
+    font-size: 18px;
+    text-align: center;
+  }
+  .arrow {
+    font-size: 40px;
+    padding: 10px;
+  }
+}
+

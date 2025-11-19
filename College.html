@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Universidad de Manila - Colleges</title>
+<link rel="stylesheet" href="College.css">
+</head>
+<body>
+
+<header>
+  <img src="UDM.jpg" alt="UDM logo">
+  <h1>UNIVERSIDAD DE MANILA</h1>
+  <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="History.html">About</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="announcement.html">Announcement</a></li>
+        <li><a href="index.php">Feedback</a></li>
+      </ul>
+    </nav>
+</header>
+
+<div class="title-wrapper">
+  <h2>College</h2>
+</div>
+
+<div class="college-layout">
+
+  <div class="left-column">
+    <div class="college" onclick="openCarouselAt(0)">
+      <img src="CCS.jpg">
+      <a href="#">College of Computing Studies</a>
+    </div>
+
+    <div class="college" onclick="openCarouselAt(2)">
+      <img src="CCJ.jpg">
+      <a href="#">College of Criminal Justice</a>
+    </div>
+
+    <div class="college" onclick="openCarouselAt(1)">
+      <img src="CHS.jpg">
+      <a href="#">College of Health Sciences</a>
+    </div>
+  </div>
+
+  <div class="right-column">
+    <div class="college" onclick="openCarouselAt(3)">
+      <img src="CED.jpg">
+      <a href="#">College of Education</a>
+    </div>
+
+    <div class="college" onclick="openCarouselAt(4)">
+      <img src="CPBM.jpg">
+      <a href="#">College of Business and Public Management</a>
+    </div>
+
+    <div class="college" onclick="openCarouselAt(6)">
+      <img src="CAS.jpg">
+      <a href="#">College of Arts and Sciences</a>
+    </div>
+
+    <div class="college" onclick="openCarouselAt(5)">
+      <img src="CL.jpg">
+      <a href="#">College of Law</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  “Uplifting Lives Through Quality Education”
+</footer>
+<div id="carouselModal" class="modal">
+
+  <div class="carousel-container">
+
+    <div class="arrow left" id="prevBtn">&#10094;</div>
+
+    <div class="carousel-content">
+      <img id="carouselLogo" class="carousel-logo">
+
+      <div class="carousel-text">
+        <h2 id="collegeName"></h2>
+        <h3 id="courseName"></h3>
+      </div>
+    </div>
+
+    <div class="arrow right" id="nextBtn">&#10095;</div>
+
+  </div>
+
+  <div class="modal-footer-text">
+    “Uplifting Lives Through Quality Education”
+  </div>
+
+  <span class="close">&times;</span>
+
+</div>
+
+<script src="College.js"></script>
+
+</body>
+</html>
